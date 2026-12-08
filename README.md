@@ -283,6 +283,6 @@ public class MainActivity extends AppCompatActivity {
 <img width="1920" height="1200" alt="Screenshot 2026-12-07 083130" src="https://github.com/user-attachments/assets/4addc6e3-030f-4750-aab2-8656b67d4ec4" />
 <img width="1920" height="1200" alt="Screenshot 2026-12-07 083142" src="https://github.com/user-attachments/assets/8ea30d27-52d5-4543-a987-854ce3b3ce9d" />
 <img width="1920" height="1200" alt="Screenshot 2026-12-07 083219" src="https://github.com/user-attachments/assets/50b62a66-8ad8-45b0-a07c-f1ad82bfd051" />
-3
+
 ## RESULT
 Thus a Simple Android Application to request storage and camera permission at RunTime in Android Studio is developed and executed successfully.
